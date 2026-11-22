@@ -27,7 +27,7 @@
 
 version: 1
 site: kaelia-ai.com
-updated: "2026-11-18"
+updated: "2026-11-22"
 
 entries:
   - id: smb-automation-examples
@@ -67,7 +67,7 @@ entries:
     en: { slug: chatgpt-vs-ai-agent-business, updated: "2026-11-03" }
     covers: ["quelle différence entre chatgpt et un agent ia"]
     crossSite: null
-    demande: { requete: "quelle différence entre chatgpt et un agent ia ?", impressions: 61, position: 8.4, releve: "2026-11-05" }  # priorité 1 : section posée le 03/11, à mesurer le 17/11 avant toute nouvelle action
+    demande: { requete: "quelle différence entre chatgpt et un agent ia ?", impressions: 64, position: 8.4, releve: "2026-11-19" }  # mesure du 22/11 (2026-S44-01, 16 j) : 0 clic, 59 impressions, position 15,3, à surveiller. Version anglaise : 91 impressions, 0 clic, position 8,9 (rapport 2026-S47-donnees) ; titre et extrait anglais à reprendre au run du 29/11 (pages modifiées le 10/11 par le maillage, fenêtre de 14 jours) ; titre français changé le 03/11, intouchable jusqu'au 02/01/2027
     gsc: { lastImport: "2026-11-01", position: null, impressions: null }  # « quelle différence entre chatgpt et un agent ia ? » 52 impressions, 0 clic, position 8,3 (rapport 2026-S44-donnees)
 
   - id: invoice-automation
@@ -79,8 +79,9 @@ entries:
     secondaryKeywords: ["OCR facture", "saisie comptable automatique", "extraction données facture", "traitement factures PME"]
     fr: { slug: automatiser-traitement-factures, published: "2026-06-11", updated: null }
     en: { slug: automate-invoice-processing }
-    covers: []
+    covers: ["automatisation du traitement des factures", "automatisation facture"]
     crossSite: null
+    demande: { requete: "automatisation du traitement des factures", impressions: 15, position: 13.5, releve: "2026-11-19" }  # brief de mise à jour en attente : briefs/a-faire/2026-11-22-factures-automatisation-titre.yaml (2026-S47-02) ; titre français changé par ce brief, pas de nouveau titre avant 60 jours
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: agent-vs-automation
@@ -119,8 +120,9 @@ entries:
     secondaryKeywords: ["gestion boîte mail", "agent IA email", "n8n", "tri automatique emails", "PME"]
     fr: { slug: automatiser-gestion-emails-professionnels, published: "2026-06-30", updated: null }
     en: { slug: automate-business-email-management }
-    covers: []
+    covers: ["ia gestion emails professionnels", "comment automatiser ses emails avec l'ia"]
     crossSite: null
+    demande: { requete: "ia gestion emails professionnels", impressions: 18, position: 16.7, releve: "2026-11-19" }  # brief de mise à jour en attente : briefs/a-faire/2026-11-22-emails-ia-question.yaml (2026-S47-01) ; titre français changé par ce brief, pas de nouveau titre avant 60 jours
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: automation-roi

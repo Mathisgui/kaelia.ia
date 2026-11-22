@@ -1,0 +1,39 @@
+# Brief de mise à jour du 2026-11-22 (stratège), action 2026-S47-02 du rapport SEO.
+id: invoice-automation
+type: mise-a-jour
+actionId: 2026-S47-02
+page: https://kaelia-ai.com/blog/automatiser-traitement-factures
+raison: >-
+  Requête à portée sur 28 jours (rapport 2026-S47-donnees) : « automatisation du traitement
+  des factures » 15 impressions, 0 clic, position 13,5, sur cette page. Nouvelle requête de la
+  semaine : « automatisation facture » 20 impressions, position 23. Les gens tapent le nom
+  (« automatisation »), le titre actuel porte le verbe : « Automatiser le traitement de vos
+  factures : le guide pratique ». Relevé complémentaire (inputs/gsc/kaelia-ai/2026-11-19.json,
+  28 jours) : la page reçoit 139 impressions, 1 clic, position 22,7 ; « automatisation
+  factures » 10 impressions, position 23 ; « comment automatiser saisie factures » 5
+  impressions, position 30. Le seul clic vient de « automatiser factures comptafirst » (4
+  impressions) : le nouveau titre garde « factures » et « traitement ». Article publié le
+  2026-06-11, jamais modifié depuis (carte : updated null), donc hors de la fenêtre de 14
+  jours. Article entré dans l'index entre le 10 et le 15 novembre (rapport 2026-S46).
+demande: { requete: "automatisation du traitement des factures", impressions: 15, position: 13.5, releve: "2026-11-19" }
+changes:
+  - champ: title
+    fr: "Automatisation des factures : traitement, étapes et budget"
+    en: null  # aucune donnée anglaise ne motive un changement
+  - champ: excerpt
+    fr: "Automatisation du traitement des factures en PME : coût réel de la saisie manuelle, étapes d'un circuit fiable, cas particuliers et budget à prévoir."
+    en: null
+  - champ: section
+    h2: "Comment fonctionne l'automatisation du traitement des factures ?"
+    placement: "remplace le titre de la section « Ce que fait l'automatisation, étape par étape » ; le corps de la section reste, précédé d'un paragraphe de réponse"
+    mustInclude:
+      - "un paragraphe de 40 à 60 mots, autonome, placé avant la liste numérotée, qui résume les six étapes déjà écrites : réception, lecture, extraction des champs, contrôle de cohérence, saisie, classement"
+      - "la liste numérotée existante, inchangée"
+      - "aucun chiffre nouveau, aucun taux de lecture, aucun nom d'outil ajouté"
+    en:
+      h2: "How does invoice processing automation work?"
+      placement: "même changement dans automate-invoice-processing.mdx, à la place de « What the automation does, step by step »"
+      note: "paragraphe de réponse en anglais avant la liste ; titre et extrait anglais intacts"
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Titre et extrait français, titre de section et paragraphe de réponse (FR et EN), rien d'autre : slug, keywords, chiffres et liens existants intacts."

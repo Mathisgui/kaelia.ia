@@ -1,0 +1,40 @@
+# Brief de mise à jour du 2026-11-22 (stratège), action 2026-S47-01 du rapport SEO.
+id: email-automation
+type: mise-a-jour
+actionId: 2026-S47-01
+page: https://kaelia-ai.com/blog/automatiser-gestion-emails-professionnels
+raison: >-
+  Requête à portée sur 28 jours (rapport 2026-S47-donnees) : « ia gestion emails
+  professionnels » 18 impressions, 0 clic, position 16,7, sur cette page. Nouvelles requêtes
+  de la semaine : « agent ia mail » 18 impressions, position 32,3, et « automatisation d'email
+  ia » 14 impressions, position 26,2. Toutes portent le mot « ia », absent du titre actuel
+  (« Comment automatiser le traitement des emails professionnels ») et de tous les titres de
+  section. Relevé complémentaire (inputs/gsc/kaelia-ai/2026-11-19.json, 28 jours) : la page
+  reçoit 163 impressions, 0 clic, position 19,3 ; « comment automatiser ses emails avec l'ia »
+  7 impressions, position 23,3. Aucune requête ne lui apporte de clic : le nouveau titre n'a
+  rien à préserver. Article publié le 2026-06-30, jamais modifié depuis (carte : updated null),
+  donc hors de la fenêtre de 14 jours. Mise à jour des articles emails : troisième priorité de
+  la ligne éditoriale du 10/11.
+demande: { requete: "ia gestion emails professionnels", impressions: 18, position: 16.7, releve: "2026-11-19" }
+changes:
+  - champ: title
+    fr: "Automatiser ses emails professionnels avec l'IA : le guide"
+    en: null  # la version anglaise est en position 4,4 sur 10 impressions : aucune donnée ne motive un changement
+  - champ: excerpt
+    fr: "Automatiser ses emails professionnels avec l'IA, étape par étape : audit du flux, classement, réponses préparées, validation humaine et mise à jour du CRM."
+    en: null
+  - champ: section
+    h2: "Comment automatiser ses emails avec l'IA ?"
+    placement: "nouvelle section, juste après l'introduction, avant « Étape 1 : auditer le flux avant de toucher à quoi que ce soit »"
+    mustInclude:
+      - "réponse dans les 40 à 60 premiers mots, autonome, reprise des cinq étapes déjà décrites dans l'article : mesurer ce qui arrive dans la boîte, faire classer chaque message par un modèle IA, faire préparer un brouillon de réponse pour les motifs répétitifs, garder une validation humaine avant tout envoi, reporter l'information dans le CRM"
+      - "une phrase qui distingue le rôle de l'IA (lire, classer, rédiger un brouillon) de celui du workflow (router, étiqueter, écrire dans le CRM), idée déjà présente dans « Étape 2 » et « Les outils nécessaires »"
+      - "réponse négative assumée, déjà présente dans « Étape 3 » : l'IA prépare la réponse, elle ne l'envoie pas à la place d'une personne"
+      - "une phrase de transition vers les étapes détaillées ; aucun chiffre nouveau, aucun nom d'outil qui ne figure pas déjà dans l'article"
+    en:
+      h2: "How do you automate your emails with AI?"
+      placement: "même placement dans automate-business-email-management.mdx"
+      note: "même section en anglais ; titre et extrait anglais intacts"
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Titre et extrait français, section ajoutée (FR et EN), rien d'autre : slug, keywords, titre et extrait anglais intacts. Aucun chiffre nouveau, aucun nouvel outil nommé."
