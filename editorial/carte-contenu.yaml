@@ -77,11 +77,11 @@ entries:
     cluster: automatisation
     pillar: agentDocs
     secondaryKeywords: ["OCR facture", "saisie comptable automatique", "extraction données facture", "traitement factures PME"]
-    fr: { slug: automatiser-traitement-factures, published: "2026-06-11", updated: null }
-    en: { slug: automate-invoice-processing }
+    fr: { slug: automatiser-traitement-factures, published: "2026-06-11", updated: "2026-11-24" }
+    en: { slug: automate-invoice-processing, updated: "2026-11-24" }
     covers: ["automatisation du traitement des factures", "automatisation facture"]
     crossSite: null
-    demande: { requete: "automatisation du traitement des factures", impressions: 15, position: 13.5, releve: "2026-11-19" }  # brief de mise à jour en attente : briefs/a-faire/2026-11-22-factures-automatisation-titre.yaml (2026-S47-02) ; titre français changé par ce brief, pas de nouveau titre avant 60 jours
+    demande: { requete: "automatisation du traitement des factures", impressions: 15, position: 13.5, releve: "2026-11-19" }  # mise à jour 2026-S47-02 appliquée le 2026-11-24 ; titre français changé, pas de nouveau titre avant le 2027-01-23
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: agent-vs-automation
