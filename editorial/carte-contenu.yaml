@@ -118,11 +118,11 @@ entries:
     cluster: automatisation
     pillar: agentEmail
     secondaryKeywords: ["gestion boîte mail", "agent IA email", "n8n", "tri automatique emails", "PME"]
-    fr: { slug: automatiser-gestion-emails-professionnels, published: "2026-06-30", updated: null }
-    en: { slug: automate-business-email-management }
+    fr: { slug: automatiser-gestion-emails-professionnels, published: "2026-06-30", updated: "2026-11-24" }
+    en: { slug: automate-business-email-management, updated: "2026-11-24" }
     covers: ["ia gestion emails professionnels", "comment automatiser ses emails avec l'ia"]
     crossSite: null
-    demande: { requete: "ia gestion emails professionnels", impressions: 18, position: 16.7, releve: "2026-11-19" }  # brief de mise à jour en attente : briefs/a-faire/2026-11-22-emails-ia-question.yaml (2026-S47-01) ; titre français changé par ce brief, pas de nouveau titre avant 60 jours
+    demande: { requete: "ia gestion emails professionnels", impressions: 18, position: 16.7, releve: "2026-11-19" }  # mise à jour 2026-S47-01 appliquée le 2026-11-24 ; titre français changé, pas de nouveau titre avant le 2027-01-23
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: automation-roi
