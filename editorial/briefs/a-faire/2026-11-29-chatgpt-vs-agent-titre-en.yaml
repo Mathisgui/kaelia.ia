@@ -1,0 +1,28 @@
+# Brief de mise à jour du 2026-11-29 (stratège), action 2026-S48-01 du rapport SEO.
+id: chatgpt-vs-agent
+type: mise-a-jour
+actionId: 2026-S48-01
+page: https://kaelia-ai.com/en/blog/chatgpt-vs-ai-agent-business
+raison: >-
+  Page vue mais peu cliquée sur 28 jours (rapport 2026-S48-donnees) : 76 impressions, 0 clic,
+  taux de clic 0,0 %, position 6,7. La page est déjà en première page : c'est le titre et
+  l'extrait affichés par Google qui ne répondent pas à ce qui est tapé. Requêtes relevées sur
+  cette page (inputs/gsc/kaelia-ai/2026-11-26.json, 28 jours) : « ai marketing agent vs
+  chatgpt » 9 impressions, position 12,6 ; « how is an ai agent different from using chatgpt
+  with marketing automations? » 9 impressions, position 3 ; « chatgpt workspace agents vs a
+  company agent platform? » 5 impressions, position 7,4. Elles disent « AI agent vs ChatGPT »
+  et « different » ; le titre anglais actuel, « ChatGPT or an AI agent: which does your
+  business need? », ne porte ni « vs » ni « difference ». Titre anglais jamais retouché
+  (2026-S44-01 n'a changé que le titre français, le 2026-11-03). Dernière modification de la
+  page : 2026-11-10 (liens internes), donc hors de la fenêtre de 14 jours. Aucun clic à
+  préserver : la page n'en reçoit sur aucune requête.
+changes:
+  - champ: title
+    en: "AI agent vs ChatGPT: what's the difference for a business?"
+    fr: null  # titre français changé le 2026-11-03 : pas de nouveau titre avant le 2027-01-02
+  - champ: excerpt
+    en: "An AI agent differs from ChatGPT on one point: ChatGPT answers when you ask, an agent works inside your tools. Three side-by-side scenarios and the prices to decide."
+    fr: null
+sources: []
+terrainCaseId: null
+constraints: "Ne changer que le titre et l'extrait anglais. Corps, slug, keywords et version française intacts, pour que l'effet se mesure. Aucun chiffre nouveau."
