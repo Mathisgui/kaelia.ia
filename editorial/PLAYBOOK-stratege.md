@@ -72,6 +72,19 @@ de ces deux preuves existe :
    `inputs/gsc/synthese.json`) avec au moins dix impressions sur 28 jours ;
 2. une suggestion Google la contient sous forme de question entière.
 
+3. (blog Kaelia seulement, depuis le 03/12/2026) une suggestion Google la
+   contient telle quelle, relevée par la méthode de l'étape 2 ter, et elle
+   nomme à la fois un dispositif, un statut ou une formation du catalogue ET
+   un mot de démarche (prise en charge, remboursement, montant, plafond,
+   délai, dossier, conditions, refus, cumul, éligible, gratuit, qui paie).
+   Google ne suggère que des formulations réellement tapées, mais sans dire
+   combien de fois : c'est une preuve plus faible que les deux premières. Elle
+   s'écrit `{ suggestion: "<relevée telle quelle>", graine: "<la graine>",
+   preuve: suggestion-intention, releve: "<date>" }`, et deux briefs au plus
+   par semaine s'appuient sur elle. La relecture à 60 jours (étape 8) dira si
+   ces articles trouvent leur public : notez-le dans le rapport quand le
+   premier atteint 60 jours.
+
 Sans preuve, l'entrée reste en `planifie`, sans brief, quel que soit son
 score. La preuve s'écrit dans la carte, champ `demande` :
 `{ requete: "portage qualiopi tarif", impressions: 87, position: 24.6, releve: "2026-11-05" }`,
@@ -89,6 +102,99 @@ n'est pas un doublon : c'est la page pilier qui ne répond pas.
 proposés dans un brief reprennent la requête telle qu'elle est tapée. Aucun
 titre de promesse (« Gagnez du temps avec… », « Optimisez… », « Libérez… ») :
 ce sont ceux des articles que personne ne clique.
+
+## Étape 2 ter — Kaelia : partir des questions des clients (décision de Mathis du 03/12/2026)
+
+Le 29/11, un seul brief Kaelia est sorti, et le rédacteur du jeudi 03/12 n'a
+rien eu à écrire. La cause n'est pas un manque de sujets : Search Console ne
+montre que les requêtes où le site apparaît déjà, et la recherche de requêtes
+ne partait que de lui. Désormais, chaque dimanche, vous partez aussi de
+l'autre bout : **qui peut devenir client de Kaelia, et que tape cette
+personne quand elle a un problème que Kaelia sait résoudre ?** C'est la
+question la plus importante de votre run côté Kaelia.
+
+**1. Les personnes, et ce qu'elles cherchent.** Kaelia sait répondre à
+quatre publics. Pour chacun, mettez-vous à sa place avant d'ouvrir un outil :
+quelle situation le fait chercher aujourd'hui, avec quels mots à lui (pas
+ceux d'un organisme de formation) ?
+
+| Public | Ce qui le fait chercher | Formes de requête |
+|---|---|---|
+| Dirigeant non salarié : gérant, artisan, commerçant, profession libérale, micro-entrepreneur, président de SAS, conjoint collaborateur | Il veut se former sans payer de sa poche, ne sait pas de quel fonds il dépend, a reçu un refus, attend un remboursement, a une date limite | « qui finance la formation d'un [statut] », « [financeur] [démarche] », « formation [thème] prise en charge [financeur] », « combien [financeur] rembourse », « [financeur] délai remboursement », « [statut] droit à la formation » |
+| Employeur de TPE ou PME, ou la personne qui gère la formation | Il doit former un salarié ou une équipe, veut savoir ce que son OPCO prend, comment monter le dossier, ce que la loi lui impose | « [opco] prise en charge formation [thème] », « plan de développement des compétences [taille] », « formation obligatoire [sujet] entreprise », « budget formation [taille] salariés » |
+| Personne qui cherche une formation du catalogue | Elle a un besoin de métier (Excel, management, prise de parole, anglais, IA, droit, gestion) et se demande si c'est finançable, combien de temps, pour quel résultat | « formation [thème] [statut ou métier] », « formation [thème] financée », « formation [thème] [financeur] », « formation [thème] durée », « formation [thème] à distance prise en charge » |
+| Formateur indépendant ou petit organisme | Il veut vendre des formations financées sans avoir Qualiopi, ou sécuriser sa sous-traitance | « formateur sans qualiopi [démarche] », « sous-traitance formation [point précis] », « portage qualiopi [question] », « [obligation administrative] formateur indépendant » |
+
+**2. Construire les graines en croisant trois listes**, puis les passer aux
+suggestions Google de l'étape 2 :
+
+- les **dispositifs et financeurs** : AGEFICE, FIFPL, FAFCEA, chacun des dix
+  OPCO qui ont une page pilier, CPF, plan de développement des compétences,
+  FNE-Formation, crédit d'impôt formation du dirigeant, Qualiopi, numéro de
+  déclaration d'activité, bilan pédagogique et financier ;
+- les **statuts et métiers** : ceux du tableau, plus les métiers des fiches
+  du catalogue (avocat, agent immobilier, hôtelier, restaurateur, artisan du
+  bâtiment, profession de santé libérale) ;
+- les **formations du catalogue** : les pages `/formations/…` de
+  `kaelia-blog/etat/sitemap.txt`, nommées avec les mots du client (« formation
+  excel », « formation management », « formation prise de parole », « formation
+  anglais professionnel », « formation ia »), pas avec l'intitulé de la fiche.
+
+Chaque dimanche, travaillez **au moins douze graines** : quatre croisements
+financeur × démarche, quatre statut × formation ou financement, quatre
+formation du catalogue × financeur ou métier. Changez de graines d'une
+semaine à l'autre : notez celles du jour dans la ligne de journal, et ne
+reprenez pas celles des quatre dernières semaines. Pour chaque graine,
+relevez les suggestions nues, puis avec les préfixes « comment », « combien »,
+« qui », « est-ce que », « peut-on », « quand », « quel », « pourquoi »,
+« sans », et les lettres de a à z quand la graine rend moins de cinq
+suggestions. Pendant la recherche web de l'étape 2, relevez aussi les
+« autres questions » et « recherches associées » quand l'outil les montre,
+et les questions posées telles quelles dans les forums et les pages d'aide
+des financeurs : ce sont les mots des gens.
+
+**3. Le test « Kaelia peut répondre ».** Une requête relevée n'entre dans la
+carte que si les trois réponses sont oui :
+
+1. **la personne peut devenir cliente** : quelqu'un à former, un employeur
+   qui forme, ou un formateur à porter. Un étudiant, un demandeur d'emploi
+   qui cherche une formation longue ou diplômante, un curieux de la règle :
+   non ;
+2. **Kaelia a une suite à lui proposer** : une formation du catalogue, une
+   démarche de financement qu'elle accompagne (page pilier ou simulateur), ou
+   le portage. Sinon l'article informe et ne mène nulle part : non ;
+3. **une source officielle répond**, que vous avez ouverte. Sinon le brief ne
+   pourra pas exister : l'entrée attend en `planifie` avec la mention « source
+   à trouver ».
+
+Les formations du catalogue entrent donc dans la ligne éditoriale du blog
+Kaelia, à côté du financement et du portage, à une condition : la requête dit
+que la personne cherche à se former ou à faire financer (« formation », un
+financeur, un statut). « Comment faire un tableau croisé dynamique » ou
+« réussir sa prise de parole » restent dehors : ces requêtes amènent des
+lecteurs, pas des personnes à former. La règle « un brief sur deux relève du
+cluster portage » (étape 6 bis) et la limite d'un brief IA en attente ne
+changent pas.
+
+**4. Tenir une réserve.** Toute requête qui passe le test entre dans
+`carte-contenu.yaml` en `planifie` avec sa preuve (`demande`), sa graine et
+sa date, même si vous ne la briefez pas ce jour-là. Objectif : **dix entrées
+Kaelia en `planifie` avec preuve de demande**, pour que les semaines creuses
+se servent dans la réserve au lieu de repartir de zéro. Chaque dimanche,
+commencez par elle : renotez sur la grille les entrées en `planifie` dont le
+relevé a plus de 28 jours, ou qui attendaient une preuve que la troisième
+voie du préfiltre (étape 2 bis) leur donne aujourd'hui.
+
+**5. L'objectif de stock.** À la fin du run, `kaelia-blog/briefs/a-faire/`
+contient **au moins deux briefs**, quatre si la réserve le permet (le
+rédacteur en consomme deux par semaine). Cela ne lève aucune règle : six
+points sur la grille, une preuve de demande, des sources officielles avec
+citation exacte, pas de doublon. Si vous finissez sous deux briefs, ne
+remplissez pas : écrivez dans le rapport, section « Décisions pour toi »,
+les trois meilleures requêtes écartées, chacune avec la règle précise qui
+l'a arrêtée (ligne de grille manquante, preuve absente, pilier qui couvre,
+source introuvable) et ce qu'il faudrait pour la débloquer. Mathis tranche
+alors la règle, pas vous.
 
 ## Étape 3 — Juger une requête sans outil payant
 
@@ -203,6 +309,28 @@ absorbées, et au blog de Kaelia quand son dépôt est attaché. Deux articles q
 répondent à la même question se cannibalisent : ils se disputent la même
 place et n'en obtiennent aucune.
 
+**Un pilier Kaelia ne couvre une question que s'il y répond** (précision du
+03/12/2026). Avant d'écarter une requête parce qu'une page pilier traite le
+même financeur, ouvrez la page et cherchez la phrase qui répond à cette
+question précise. Trois cas :
+
+- la page répond en une phrase directe, sous un titre ou dans sa FAQ : c'est
+  un doublon, pas d'article ;
+- la page effleure le sujet (une ligne dans un tableau, une mention sans le
+  cas de figure, le délai sans la marche à suivre) et la question appelle
+  plus de trois cents mots pour être bien traitée (étapes, pièces, cas par
+  statut, exemple chiffré sourcé) : c'est un article satellite, lié au
+  pilier, avec dans le brief un champ `distinctDuPilier` qui cite ce que la
+  page dit et ce qu'elle ne dit pas. La règle des cinquante impressions de
+  l'étape 2 bis reste une voie d'entrée, elle n'est plus la seule ;
+- la page ne dit rien et trois lignes suffiraient : proposez à Mathis la
+  question de FAQ à ajouter au pilier (rapport, « Décisions pour toi »), pas
+  d'article.
+
+Le 29/11, « demande de prise en charge fafcea », « combien de formation par
+an fafcea » et « agefice est il un opco » ont été écartées comme doublons
+sans que ce tri soit écrit : repassez-les par ces trois cas.
+
 Si l'intention est déjà couverte, la bonne réponse n'est pas un nouvel article
 mais une mise à jour : passer l'entrée en `status: a-mettre-a-jour` et écrire
 un brief qui liste les sections à ajouter à l'article existant. Rafraîchir une
@@ -221,6 +349,15 @@ Il porte donc, obligatoirement :
   ne font pas,
 - ce que les pages en tête traitent, et surtout ce qu'elles laissent de côté,
 - les vraies questions que se posent les gens, relevées dans les suggestions,
+- **les phrases clés** (champ `phrasesCles`, obligatoire pour Kaelia depuis le
+  03/12/2026) : trois à six formulations relevées telles que les gens les
+  tapent, chacune avec sa provenance (`gsc` avec impressions et position, ou
+  `suggestion` avec la graine) et l'endroit où le rédacteur la place (`titre`,
+  `intro`, `h2`, `faq`). La requête principale va dans le titre et dans la
+  première phrase ; chaque autre phrase clé devient un titre de section ou une
+  question de FAQ, mot pour mot quand c'est du français correct. Aucune phrase
+  clé inventée ou reformulée « pour faire mieux » : le rédacteur ne peut pas
+  vérifier, il recopiera,
 - un plan en cinq à sept sections, dont deux formulées en question, chacune
   avec ce qu'elle doit contenir,
 - **les sources, avec pour chacune la citation exacte relevée sur la page.**
@@ -421,7 +558,7 @@ Garde-fous :
   c'est appliqué** (décision de Mathis du 18/11/2026). Inscrivez l'action
   au registre avec `application: auto`, `wp_type`, `wp_id`, `titre` (20 à 60
   caractères) et `description` (70 à 160). L'identifiant se relève sur
-  `https://kaelia-formacoach.com/wp-json/wp/v2/posts?slug=<slug>&_fields=id,link`
+  `https://kaelia-formations.com/wp-json/wp/v2/posts?slug=<slug>&_fields=id,link`
   (ou `pages`), et le lien rendu doit être celui de l'action. Au push du
   rapport, `scripts/appliquer.mjs` contrôle, sauvegarde, pose dans Yoast,
   relit, passe l'action en `faite` avec sa date, et le mail affiche le
@@ -469,7 +606,8 @@ n'écrivez rien d'autre dans `kaelia-ia-editorial` que le dossier `rapports/`.
 
 ## Étape 9 — Surveiller les pages piliers de Kaelia
 
-Lire `https://kaelia-formacoach.com/sitemap_index.xml`. Les pages de
+Lire `https://kaelia-formations.com/sitemap_index.xml` (le site a changé
+d'adresse le 25/11/2026 ; l'ancienne, kaelia-formacoach.com, redirige en 301). Les pages de
 financement et de portage sont rédigées mais pas en ligne. Dès que l'une
 apparaît, préparer la liste exacte des liens à insérer vers elle depuis les
 articles déjà publiés : article concerné, phrase, ancre, cible. Ne rien
@@ -495,6 +633,7 @@ cette comparaison.
 | Quatre briefs ou plus déjà en attente | Ne pas en écrire de nouveaux. Consacrer le run aux données Search Console, au rapport et au maillage |
 | Pas de fichier de données pour la semaine | Pas de rapport, une ligne dans le journal : le filet du lundi préviendra Mathis |
 | Aucune requête candidate à six points | Ligne dans `journal.md`, aucun brief. Ne jamais briefer pour remplir |
+| Moins de deux briefs Kaelia en attente à la fin du run | Ne pas remplir. Dans le rapport, « Décisions pour toi » : les trois meilleures requêtes écartées et la règle qui a arrêté chacune (étape 2 ter, point 5) |
 | Une requête à six points sans preuve de demande (étape 2 bis) | Entrée en `planifie`, sans brief. Le score ne remplace pas la preuve |
 | Le linter des briefs refuse un brief | Le corriger, ou le déplacer dans `briefs/refuses/` avec le motif en première ligne |
 | Push non confirmé par `ls-remote` | Le signaler comme un échec, ne pas conclure au succès |
