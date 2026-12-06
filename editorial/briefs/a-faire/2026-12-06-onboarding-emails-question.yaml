@@ -1,0 +1,40 @@
+# Brief de mise à jour du 2026-12-06 (stratège), action 2026-S49-01 du rapport SEO.
+id: onboarding-automation
+type: mise-a-jour
+actionId: 2026-S49-01
+page: https://kaelia-ai.com/blog/automatiser-onboarding-client
+raison: >-
+  Requête à portée sur 28 jours (rapport 2026-S49-donnees) : « comment automatiser les emails
+  d'onboarding » 16 impressions, 0 clic, position 10,1, sur cette page. Relevé complémentaire
+  (inputs/gsc/kaelia-ai/2026-12-03.json, 28 jours) : la page reçoit 37 impressions, 0 clic,
+  position 14,3 ; « automatisation onboarding client » 10 impressions, position 15,2 ;
+  « onboarding ia » 4 impressions, position 24,8. Le titre actuel, « Automatiser l'onboarding
+  client », ne porte pas le mot « emails » et aucun titre de section ne pose la question telle
+  qu'elle est tapée. Aucune requête n'apporte de clic à la page : le nouveau titre n'a rien à
+  préserver, et il garde « automatiser l'onboarding client » mot pour mot. Dernière
+  modification de l'article : 2026-09-24 (champ updated des deux fichiers), donc hors de la
+  fenêtre de 14 jours ; titre jamais retouché. Mise à jour des articles emails et relances :
+  troisième priorité de la ligne éditoriale du 10/11.
+demande: { requete: "comment automatiser les emails d'onboarding", impressions: 16, position: 10.1, releve: "2026-12-03" }
+changes:
+  - champ: title
+    fr: "Automatiser l'onboarding client : emails, étapes et outils"
+    en: null  # la page anglaise n'apparaît dans aucune requête du relevé : rien ne motive un changement
+  - champ: excerpt
+    fr: "Automatiser l'onboarding client et ses emails, du contrat signé au client opérationnel : les étapes, les outils et les chiffres réels, sans perdre le contact humain."
+    en: null
+  - champ: section
+    h2: "Comment automatiser les emails d'onboarding ?"
+    placement: "nouvelle section, entre « Étape 2 : déclencher automatiquement la séquence à la signature » et « Étape 3 : suivre les documents manquants sans relance manuelle »"
+    mustInclude:
+      - "réponse dans les 40 à 60 premiers mots, autonome, faite d'idées déjà écrites dans l'article : la signature du contrat déclenche la séquence, qui envoie l'email de bienvenue et l'email de demande de documents, puis relance après un délai raisonnable, et prévient une personne quand une relance reste sans réponse"
+      - "une liste courte des emails de la séquence, tirée des étapes 2 et 3 : bienvenue, demande de documents, proposition du rendez-vous de démarrage, relance des pièces manquantes"
+      - "réponse négative assumée, déjà présente dans les étapes 3 et 5 : la séquence évite l'oubli, elle ne remplace pas la relation ; le premier échange important reste porté par une personne"
+      - "une phrase de transition vers l'étape 3 ; aucun chiffre nouveau, aucun nom d'outil qui ne figure pas déjà dans l'article, aucun lien nouveau"
+    en:
+      h2: "How do you automate onboarding emails?"
+      placement: "même placement dans automate-client-onboarding.mdx, entre « Step 2: trigger the sequence automatically at signature » et « Step 3: track missing documents without manual chasing »"
+      note: "même section en anglais ; titre et extrait anglais intacts"
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Titre et extrait français, une section ajoutée (FR et EN), rien d'autre : slug, keywords, titre et extrait anglais, chiffres et liens existants intacts."

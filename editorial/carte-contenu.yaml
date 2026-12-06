@@ -27,7 +27,7 @@
 
 version: 1
 site: kaelia-ai.com
-updated: "2026-11-29"
+updated: "2026-12-06"
 
 entries:
   - id: smb-automation-examples
@@ -95,7 +95,7 @@ entries:
     en: { slug: ai-agent-vs-automation, updated: "2026-11-17" }
     covers: []
     crossSite: null
-    demande: { requete: "ai agents vs automation", impressions: 113, position: 31.5, releve: "2026-11-05" }  # priorité 1, page anglaise : tableau comparatif et FAQ ; la page française (7 impressions) est à relier ou à fusionner
+    demande: { requete: "ai agents vs automation", impressions: 208, position: 23.8, releve: "2026-12-03" }  # 113 impressions, position 31,5 au 2026-11-05 ; brief de mise à jour 2026-S49-02 (briefs/a-faire/2026-12-06-agent-vs-automation-workflow.yaml) sur « ai agents vs workflow automation » (22 impressions, position 17,5) ; mesure de 2026-S46-01 à 16 jours : 0 clic, 258 impressions, position 18,2 ; priorité 1, page anglaise : tableau comparatif et FAQ ; la page française (7 impressions) est à relier ou à fusionner
     gsc: { lastImport: "2026-10-25", position: null, impressions: null }  # requêtes à portée : « ai automation agent » position 19, « agent automation » position 15,2 (rapport 2026-S43-donnees)
 
   - id: follow-up-automation
@@ -158,10 +158,11 @@ entries:
     cluster: automatisation
     pillar: agentSales
     secondaryKeywords: ["automatisation onboarding", "parcours client", "intégration client PME"]
-    fr: { slug: automatiser-onboarding-client, published: "2026-07-21", updated: null }
+    fr: { slug: automatiser-onboarding-client, published: "2026-07-21", updated: null }  # le fichier porte updated 2026-09-24
     en: { slug: automate-client-onboarding }
-    covers: []
+    covers: ["comment automatiser les emails d'onboarding", "automatisation onboarding client"]
     crossSite: null
+    demande: { requete: "comment automatiser les emails d'onboarding", impressions: 16, position: 10.1, releve: "2026-12-03" }  # brief de mise à jour 2026-S49-01 (briefs/a-faire/2026-12-06-onboarding-emails-question.yaml) : titre et extrait français, section en question FR et EN
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: reporting-automation
