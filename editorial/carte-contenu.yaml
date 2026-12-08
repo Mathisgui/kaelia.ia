@@ -158,8 +158,8 @@ entries:
     cluster: automatisation
     pillar: agentSales
     secondaryKeywords: ["automatisation onboarding", "parcours client", "intégration client PME"]
-    fr: { slug: automatiser-onboarding-client, published: "2026-07-21", updated: null }  # le fichier porte updated 2026-09-24
-    en: { slug: automate-client-onboarding }
+    fr: { slug: automatiser-onboarding-client, published: "2026-07-21", updated: "2026-12-08" }
+    en: { slug: automate-client-onboarding, updated: "2026-12-08" }
     covers: ["comment automatiser les emails d'onboarding", "automatisation onboarding client"]
     crossSite: null
     demande: { requete: "comment automatiser les emails d'onboarding", impressions: 16, position: 10.1, releve: "2026-12-03" }  # brief de mise à jour 2026-S49-01 (briefs/a-faire/2026-12-06-onboarding-emails-question.yaml) : titre et extrait français, section en question FR et EN
