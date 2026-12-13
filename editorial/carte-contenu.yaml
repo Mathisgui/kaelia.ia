@@ -27,7 +27,7 @@
 
 version: 1
 site: kaelia-ai.com
-updated: "2026-12-06"
+updated: "2026-12-13"
 
 entries:
   - id: smb-automation-examples
@@ -370,7 +370,7 @@ entries:
     en: { slug: null }
     covers: []
     crossSite: "Aucune entrée Kaelia sur la prospection ou la vente (contrôle du 2026-11-10)."
-    demande: { requete: "agent ia commercial", impressions: 35, position: 47.9, releve: "2026-11-05" }
+    demande: { requete: "agent ia commercial", impressions: 35, position: 47.9, releve: "2026-11-05" }  # relevé du 2026-12-13 sur le dernier fichier disponible (28 jours au 2026-12-05) : 2 impressions, position 57,5 ; suggestions Google sans question entière (« agent ia pour commercial », « agent ia prospection commerciale ») : préfiltre non passé, pas de brief, pas de note
     note: >-
       Article, pas une page service : ce qu'un agent IA commercial fait et ne fait pas. Requêtes
       voisines : « agents commerciaux ia » 15 impressions (position 41,3), « agent commercial ia »
