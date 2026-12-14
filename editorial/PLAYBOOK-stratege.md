@@ -491,6 +491,11 @@ si ça a marché.
   préviendra Mathis ;
 - `inputs/gsc/synthese.json` : les mêmes chiffres, en données ;
 - `rapports/actions.yaml` : les actions des semaines passées ;
+- `inputs/technique/<semaine>.md`, le plus récent : le constat technique du technicien OpenBot
+  (sitemap, indexation, redirections, données structurées, cannibalisation), chaque constat avec sa
+  preuve et « qui peut l'appliquer ». Traitez ses constats de gravité haute en premier, Kaelia d'abord.
+  Vous en faites des actions de `actions.yaml` ou des décisions pour Mathis ; vous ne recopiez pas le
+  fichier. Absent : rien à signaler, ce n'est pas une panne ;
 - `rapports/comportement-manuel.md`, seulement si la section « Comportement des visiteurs » du
   fichier de données dit « Non mesuré » : c'est un relevé fait à la main dans Google Analytics, daté
   en tête. Citez-le avec sa date, jamais comme un chiffre de la semaine, et rappelez sa réserve
