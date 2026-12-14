@@ -27,7 +27,7 @@
 
 version: 1
 site: kaelia-ai.com
-updated: "2026-12-13"
+updated: "2026-12-14"
 
 entries:
   - id: smb-automation-examples
@@ -109,6 +109,7 @@ entries:
     en: { slug: automated-client-follow-ups, updated: "2026-11-17" }
     covers: []
     crossSite: null
+    demande: { requete: "automated client follow-ups (page anglaise)", impressions: 191, position: 8.8, releve: "2026-12-10" }  # 0 clic ; brief de mise à jour 2026-S50-01 (briefs/a-faire/2026-12-14-follow-ups-titre-en.yaml) : titre et extrait anglais ; page française 39 impressions, position 17
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: email-automation
@@ -338,6 +339,7 @@ entries:
     crossSite: "Aucune entrée Kaelia sur la veille (contrôle du 2026-10-18). Se former à la veille avec l'IA relèverait de Kaelia."
     brief: briefs/a-faire/2026-10-18-ai-watch-agent.yaml
     grille: { score: 7, releve: "2026-10-18" }
+    demande: { requete: "ai competitive monitoring agent (page anglaise)", impressions: 106, position: 11.0, releve: "2026-12-10" }  # 1 clic ; brief de mise à jour 2026-S50-02 (briefs/a-faire/2026-12-14-veille-liens-prix-duree.yaml) : deux liens vers les articles prix et durée, jamais indexés
     gsc: { lastImport: null, position: null, impressions: null }
 
   # ---- Proposé par le stratège le 2026-10-25 ----

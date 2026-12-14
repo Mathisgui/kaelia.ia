@@ -1,0 +1,34 @@
+# Brief de mise à jour du 2026-12-14 (stratège), action 2026-S50-02 du rapport SEO.
+id: ai-watch-agent
+type: mise-a-jour
+actionId: 2026-S50-02
+page: https://kaelia-ai.com/blog/agent-ia-veille-concurrentielle
+raison: >-
+  Articles de plus de 14 jours toujours absents de l'index (rapport 2026-S50-donnees, « URL du
+  plan non indexée ») : /blog/prix-automatisation-ia-pme (publié le 2026-07-14, « Détectée,
+  actuellement non indexée », dernier passage : jamais), /blog/duree-projet-automatisation
+  (publié le 2026-08-25, même état), /en/blog/ai-automation-pricing-smb (« Explorée,
+  actuellement non indexée », dernier passage 2026-09-11) et /en/blog/automation-project-timeline
+  (« Google ne reconnaît pas cette URL »). Relevé du 2026-12-14 dans src/content/blog/fr :
+  l'article prix ne reçoit qu'un lien de corps (depuis agent-ia-pour-artisan), l'article durée
+  n'en reçoit aucun. Le playbook demande un lien depuis un article bien placé : l'article veille
+  est le mieux placé des articles anglais qui reçoivent des clics (/en/blog/ai-competitive-monitoring-agent :
+  106 impressions, 1 clic, position 11 ; version française : 29 impressions, 1 clic, position
+  13,7 ; inputs/gsc/kaelia-ai/2026-12-10.json, 28 jours), et sa section sur le coût parle déjà
+  de prix et de démarrage. Dernière modification de l'article veille : 2026-10-20, hors de la
+  fenêtre de 14 jours. Aucun titre ne change.
+demande: { requete: "ai competitive monitoring agent (page)", impressions: 106, position: 11.0, releve: "2026-12-10" }
+changes:
+  - champ: lien
+    from: "section « Combien coûte un agent de veille et par où commencer ? », à la fin du premier paragraphe (après « … plutôt qu'au-dessus. ») ; en anglais, section « How much does a monitoring agent cost, and where do you start? », à la fin du premier paragraphe"
+    to: "/blog/prix-automatisation-ia-pme (FR) et /en/blog/ai-automation-pricing-smb (EN)"
+    anchor: "combien coûte une automatisation IA pour une PME"
+    note: "une phrase ajoutée, sans chiffre : « Pour situer ce montant parmi les autres types de projets, voir [combien coûte une automatisation IA pour une PME](/blog/prix-automatisation-ia-pme). » En anglais : « To place this figure among other types of projects, see [how much AI automation costs for an SMB](/en/blog/ai-automation-pricing-smb). »"
+  - champ: lien
+    from: "même section, à la fin du dernier paragraphe (après la phrase sur le diagnostic gratuit de 30 minutes) ; même endroit en anglais"
+    to: "/blog/duree-projet-automatisation (FR) et /en/blog/automation-project-timeline (EN)"
+    anchor: "combien de temps pour automatiser un processus"
+    note: "une phrase ajoutée, sans chiffre : « Et pour le calendrier, voir [combien de temps pour automatiser un processus](/blog/duree-projet-automatisation). » En anglais : « For the timeline, see [how long it takes to automate a process](/en/blog/automation-project-timeline). »"
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Deux phrases de lien ajoutées dans la section coût (FR et EN), rien d'autre : titres, extraits, slug, keywords, chiffres et liens existants intacts. Aucun chiffre nouveau. Les quatre pages cibles existent dans src/content/blog (vérifié le 2026-12-14)."

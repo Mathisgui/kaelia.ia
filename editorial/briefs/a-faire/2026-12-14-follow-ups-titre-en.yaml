@@ -1,0 +1,31 @@
+# Brief de mise à jour du 2026-12-14 (stratège), action 2026-S50-01 du rapport SEO.
+id: follow-up-automation
+type: mise-a-jour
+actionId: 2026-S50-01
+page: https://kaelia-ai.com/en/blog/automated-client-follow-ups
+raison: >-
+  Page vue mais peu cliquée sur 28 jours (rapport 2026-S50-donnees) : 191 impressions, 0 clic,
+  taux de clic 0,0 %, position 8,8. C'est la cinquième page du site par impressions et la seule
+  du top 10 sans aucun clic à ce volume. Relevé complémentaire (inputs/gsc/kaelia-ai/2026-12-10.json,
+  28 jours) : les requêtes visibles de la page sont « automate client follow-ups » (position 12),
+  « automated client follow-ups » (position 29), « customer follow up automation » (position
+  71,5), « quote follow-up automation » (position 39), une impression ou deux chacune ; le reste
+  des impressions vient de requêtes que Search Console ne détaille pas. Le titre anglais,
+  « Client follow-ups: how to automate them without annoying anyone », n'a jamais été retouché
+  et ne porte ni « automated » ni « quote » ni « invoice ». Aucune requête n'apporte de clic :
+  le nouveau titre n'a rien à préserver, et il reprend le slug mot pour mot. Dernière
+  modification de la page : 2026-11-17 (section ajoutée, action 2026-S46-02), donc hors de la
+  fenêtre de 14 jours. Version française intacte : elle ne reçoit plus que 39 impressions
+  (position 17) et sa mise à jour du 17/11 se juge encore. Mise à jour des articles emails et
+  relances : troisième priorité de la ligne éditoriale du 10/11 ; l'anglais se pilote.
+demande: { requete: "automated client follow-ups (page)", impressions: 191, position: 8.8, releve: "2026-12-10" }
+changes:
+  - champ: title
+    fr: null  # titre français intact
+    en: "Automated client follow-ups: quotes, invoices and the rules"
+  - champ: excerpt
+    fr: null
+    en: "How to automate client follow-ups for quotes, unpaid invoices and missing documents: timing, tone, maximum number and human validation, without putting clients off."
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Titre et extrait anglais seulement (automated-client-follow-ups.mdx). Rien d'autre : corps, slug, keywords, titre et extrait français, chiffres et liens intacts. `updated` à la date du jour dans les deux fichiers."
