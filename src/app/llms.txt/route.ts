@@ -60,7 +60,7 @@ export function GET() {
     "",
     "> Kael'IA conçoit et déploie des agents IA et des automatisations métier sur mesure pour des TPE et PME françaises : traitement documentaire, CRM, relances, emails et reporting, directement dans les outils déjà utilisés par l'entreprise.",
     "",
-    "Kael'IA est l'activité d'agents IA et d'automatisations de Mathis Guillemois. À ne pas confondre avec Kaelia (kaelia-formacoach.com), organisme de formation certifié Qualiopi dont il est associé : les formations financées passent par Kaelia, les systèmes sur mesure par Kael'IA.",
+    "Kael'IA est l'activité d'agents IA et d'automatisations de Mathis Guillemois. À ne pas confondre avec Kaelia (kaelia-formations.com), organisme de formation certifié Qualiopi dont il est associé : les formations financées passent par Kaelia, les systèmes sur mesure par Kael'IA.",
     "",
     section("Pages principales", pages),
     section("Articles (français)", postLines("fr")),
