@@ -40,6 +40,13 @@ traité : déplacer le brief dans `briefs/refuses/` avec une première ligne
 
 ## Étape 3 — Écrire la version française
 
+Sur un guide de méthode, donner dès le début le déclencheur, le résultat
+attendu et le cas qui exige une vérification humaine. Un exemple doit montrer
+la donnée entrée et la sortie contrôlable. Si le brief le permet, relier ce
+passage à la page de service qui traite ce cas, dans la bonne langue. Vérifier
+la destination dans les routes ou les fichiers du blog. Si le brief limite
+la modification au titre, ne toucher à aucun autre passage.
+
 Suivre `gabarit-article.mdx`, qui est le seul modèle. Ne pas prendre les
 articles récents comme référence de forme.
 

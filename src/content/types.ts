@@ -135,7 +135,7 @@ export interface SolutionPageContent {
   meta: PageMeta;
   hero: SectionHeading & { cta: string };
   useCases: SectionHeading & {
-    items: { title: string; description: string }[];
+    items: { title: string; description: string; guide?: { href: string; label: string } }[];
   };
   explainer: { title: string; paragraphs: string[] };
   children: SectionHeading & {
@@ -242,6 +242,7 @@ export interface MethodPageContent {
     description: string;
     deliverables: string[];
     duration: string;
+    guide?: { href: string; label: string };
   }[];
   maintenance: { title: string; description: string; items: string[] };
   faq: FaqItem[];

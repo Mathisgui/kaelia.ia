@@ -21,6 +21,7 @@ export const automationsHub: SolutionPageContent = {
     items: [
       {
         title: "Invoice → extraction → filing → accounting",
+        guide: { href: "/en/blog/automate-invoice-processing", label: "How to automate invoice processing" },
         description:
           "Incoming invoices are read, extracted, filed and passed to your accounting tool, with no data entry.",
       },
@@ -31,6 +32,7 @@ export const automationsHub: SolutionPageContent = {
       },
       {
         title: "Unanswered quote → automatic follow-ups",
+        guide: { href: "/en/blog/automated-client-follow-ups", label: "When to follow up on a quote" },
         description:
           "Once your deadline passes, the follow-up goes out per your rules: number, tone, exceptions.",
       },
@@ -41,11 +43,13 @@ export const automationsHub: SolutionPageContent = {
       },
       {
         title: "CRM data → PDF report",
+        guide: { href: "/en/blog/automated-reporting-smb", label: "How to automate monthly reporting" },
         description:
           "Your weekly or monthly reporting generated automatically from the live data.",
       },
       {
         title: "Contract signed → client onboarding",
+        guide: { href: "/en/blog/automate-client-onboarding", label: "Plan your client onboarding emails" },
         description:
           "The moment the contract is signed: client workspaces created, welcome pack sent, milestones scheduled.",
       },

@@ -15,6 +15,7 @@ export const method: MethodPageContent = {
   steps: [
     {
       number: "01",
+      guide: { href: "/en/blog/ai-automation-pricing-smb", label: "How much does automation cost?" },
       title: "Assessment",
       description:
         "We map your actual operations: documents, double data entry, follow-ups, email, tools. The goal is to pinpoint where the hours are going and select a first high-potential use case.",
@@ -28,6 +29,7 @@ export const method: MethodPageContent = {
     },
     {
       number: "02",
+      guide: { href: "/en/blog/automation-project-timeline", label: "How long does an automation project take?" },
       title: "Prototype",
       description:
         "We build a small, measurable pilot on the selected use case. It runs on your real data, within a limited scope, to validate the results before scaling up.",

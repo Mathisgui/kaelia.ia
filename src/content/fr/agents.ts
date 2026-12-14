@@ -31,6 +31,7 @@ export const agentsHub: SolutionPageContent = {
       },
       {
         title: "Comprendre et trier les demandes entrantes",
+        guide: { href: "/blog/automatiser-gestion-emails-professionnels", label: "Trier les e-mails clients avec l’IA" },
         description:
           "Emails, formulaires, messages : l'agent identifie le motif, l'urgence et le bon destinataire, puis prépare le traitement.",
       },
@@ -46,6 +47,7 @@ export const agentsHub: SolutionPageContent = {
       },
       {
         title: "Déclencher les bonnes actions",
+        guide: { href: "/blog/agent-ia-vs-automatisation", label: "Quand choisir un agent ou une automatisation" },
         description:
           "Créer une tâche, planifier une relance, alerter la bonne personne : l'agent enchaîne les actions dans le cadre que vous avez défini.",
       },
@@ -476,6 +478,7 @@ export const agentSales: AgentPageContent = {
     items: [
       { label: "Agent de gestion des emails", href: "/agent-ia-email" },
       { label: "Agent de reporting", href: "/agent-ia-reporting" },
+      { label: "Organiser les relances de devis", href: "/blog/relances-clients-automatiques" },
       { label: "Nos cas clients", href: "/cas-clients" },
     ],
   },
@@ -604,21 +607,21 @@ export const agentKnowledge: AgentPageContent = {
 
 export const agentReporting: AgentPageContent = {
   meta: {
-    title: "Agent IA de reporting : vos rapports générés automatiquement",
+    title: "Agent IA de reporting pour PME | Excel et CRM",
     description:
-      "Un agent IA qui collecte les données dans vos outils, les consolide et génère vos rapports au format attendu, à la fréquence choisie. Fini les fins de mois à compiler.",
+      "Préparez votre rapport mensuel à partir du CRM et d’Excel. L’agent IA signale les données manquantes et vous laisse valider la synthèse avant envoi.",
   },
   breadcrumbLabel: "Agent de reporting",
   hero: {
     eyebrow: "Agent IA · Reporting",
-    title: "L'agent qui assemble vos rapports à votre place",
+    title: "Un agent IA pour votre reporting mensuel",
     description:
-      "Collecte des chiffres, consolidation et mise en forme : vos rapports arrivent prêts, à la fréquence que vous choisissez.",
+      "L’agent rassemble les données de votre CRM et de vos tableurs dans votre modèle de rapport. Vous vérifiez les écarts avant de le partager.",
   },
   mission: {
-    title: "Sa mission",
+    title: "Exemple de suivi commercial",
     description:
-      "Supprimer les heures passées à compiler des chiffres en fin de mois. L'agent collecte les données là où elles vivent (CRM, tableurs, outils métier), vérifie leur cohérence et produit le rapport au format attendu, avec une synthèse lisible.",
+      "Un devis signé apparaît dans le CRM. La facture manque dans le tableur. L’agent peut signaler le dossier à vérifier et garder deux indicateurs distincts, les ventes signées et les montants facturés.",
   },
   capabilities: {
     title: "Il peut",
@@ -692,7 +695,7 @@ export const agentReporting: AgentPageContent = {
     {
       question: "Que se passe-t-il si une donnée manque ?",
       answer:
-        "L'agent le signale explicitement au lieu de produire un rapport faux : la donnée manquante est listée, avec sa source, pour une correction rapide.",
+        "L’agent indique la donnée manquante et sa source. Vous pouvez par exemple suspendre l’envoi du rapport si le fichier des ventes du mois manque, puis reprendre après vérification.",
     },
   ],
   related: {
@@ -700,6 +703,7 @@ export const agentReporting: AgentPageContent = {
     items: [
       { label: "Agent documentaire", href: "/agent-ia-documentaire" },
       { label: "Agent commercial", href: "/agent-ia-commercial" },
+      { label: "Comment automatiser le reporting en PME", href: "/blog/reporting-automatique-pme" },
       { label: "Nos cas clients", href: "/cas-clients" },
     ],
   },

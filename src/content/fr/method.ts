@@ -15,6 +15,7 @@ export const method: MethodPageContent = {
   steps: [
     {
       number: "01",
+      guide: { href: "/blog/prix-automatisation-ia-pme", label: "Quel budget prévoir pour automatiser un processus ?" },
       title: "Diagnostic",
       description:
         "Nous cartographions vos opérations réelles : documents, ressaisies, relances, emails, outils. L'objectif est d'identifier les gisements de temps et de sélectionner un premier cas d'usage à fort potentiel.",
@@ -28,6 +29,7 @@ export const method: MethodPageContent = {
     },
     {
       number: "02",
+      guide: { href: "/blog/duree-projet-automatisation", label: "Combien de temps prend un projet d’automatisation ?" },
       title: "Prototype",
       description:
         "Nous construisons un pilote limité et mesurable sur le cas d'usage sélectionné. Il tourne sur vos vraies données, dans un périmètre restreint, pour valider le résultat avant d'industrialiser.",

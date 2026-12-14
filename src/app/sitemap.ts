@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       if (!path) continue;
       entries.push({
         url: absolute(path),
-        lastModified: new Date(),
+        // Une compilation seule ne modifie pas le contenu de ces pages.
         changeFrequency: key === "home" || key === "blog" ? "weekly" : "monthly",
         priority: PRIORITIES[key] ?? 0.5,
         ...(entry.en ? { alternates: { languages } } : {}),

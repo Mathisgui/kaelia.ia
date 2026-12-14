@@ -31,6 +31,7 @@ export const agentsHub: SolutionPageContent = {
       },
       {
         title: "Understand and sort incoming requests",
+        guide: { href: "/en/blog/automate-business-email-management", label: "How to triage client emails" },
         description:
           "Email, forms, messages: the agent identifies the topic, the urgency and the right recipient, then prepares the handling.",
       },
@@ -46,6 +47,7 @@ export const agentsHub: SolutionPageContent = {
       },
       {
         title: "Trigger the right actions",
+        guide: { href: "/en/blog/ai-agent-vs-automation", label: "When to choose an AI agent over a workflow" },
         description:
           "Create a task, schedule a follow-up, alert the right person: the agent chains actions within the boundaries you set.",
       },

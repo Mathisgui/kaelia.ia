@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import type { MethodPageContent, CommonContent } from "@/content/types";
 import PageHero from "@/components/ui/PageHero";
 import Section from "@/components/ui/Section";
@@ -55,6 +56,11 @@ export default function MethodPage({ content, common }: MethodPageProps) {
                   ))}
                 </ul>
                 <p className="text-xs uppercase tracking-widest text-white/40">{step.duration}</p>
+                {step.guide && (
+                  <Link className="mt-4 inline-block text-sm text-[#c4b5fd] underline underline-offset-4 hover:text-white" href={step.guide.href}>
+                    {step.guide.label}
+                  </Link>
+                )}
               </div>
             </GlassCard>
           </Reveal>

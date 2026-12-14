@@ -8,7 +8,7 @@ export const automationsHub: SolutionPageContent = {
   },
   hero: {
     eyebrow: "Automatisations",
-    title: "Des automatisations qui exécutent vos processus, sans erreur",
+    title: "Automatisez le suivi de vos factures, devis et clients",
     description:
       "Une automatisation connecte vos outils entre eux et exécute un processus prédéfini, de façon fiable et traçable. C'est la brique la plus rentable pour éliminer la ressaisie et les oublis.",
     cta: "Identifier mes processus automatisables",
@@ -21,6 +21,7 @@ export const automationsHub: SolutionPageContent = {
     items: [
       {
         title: "Facture → extraction → classement → comptabilité",
+        guide: { href: "/blog/automatiser-traitement-factures", label: "Comment automatiser la saisie des factures" },
         description:
           "Les factures reçues sont lues, extraites, classées et transmises à votre outil comptable, sans saisie.",
       },
@@ -31,6 +32,7 @@ export const automationsHub: SolutionPageContent = {
       },
       {
         title: "Devis sans réponse → relances automatiques",
+        guide: { href: "/blog/relances-clients-automatiques", label: "Quand relancer un client après un devis" },
         description:
           "Passé votre délai, la relance part selon vos règles : nombre, ton, exceptions.",
       },
@@ -41,11 +43,13 @@ export const automationsHub: SolutionPageContent = {
       },
       {
         title: "Données CRM → rapport PDF",
+        guide: { href: "/blog/reporting-automatique-pme", label: "Choisir les indicateurs du rapport" },
         description:
           "Votre reporting hebdomadaire ou mensuel généré automatiquement depuis les données réelles.",
       },
       {
         title: "Signature → onboarding client",
+        guide: { href: "/blog/automatiser-onboarding-client", label: "Préparer les e-mails d’accueil" },
         description:
           "Dès la signature : création des espaces client, envoi du dossier de bienvenue, planification des étapes.",
       },

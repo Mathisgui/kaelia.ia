@@ -37,6 +37,11 @@ export default function SolutionPage({ content, common }: SolutionPageProps) {
                 <div className="flex h-full flex-col gap-3 p-8">
                   <h3 className="font-serif text-xl font-bold text-white">{item.title}</h3>
                   <p className="text-sm leading-relaxed text-white/80">{item.description}</p>
+                  {item.guide && (
+                    <Link className="mt-auto text-sm text-[#c4b5fd] underline underline-offset-4 hover:text-white" href={item.guide.href}>
+                      {item.guide.label}
+                    </Link>
+                  )}
                 </div>
               </GlassCard>
             </Reveal>
