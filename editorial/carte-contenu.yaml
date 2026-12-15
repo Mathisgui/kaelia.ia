@@ -106,10 +106,10 @@ entries:
     pillar: agentSales
     secondaryKeywords: ["relance devis", "relance facture impayée", "automatisation commerciale", "relance automatique PME"]
     fr: { slug: relances-clients-automatiques, published: "2026-06-24", updated: "2026-11-17" }
-    en: { slug: automated-client-follow-ups, updated: "2026-11-17" }
+    en: { slug: automated-client-follow-ups, updated: "2026-12-15" }
     covers: []
     crossSite: null
-    demande: { requete: "automated client follow-ups (page anglaise)", impressions: 191, position: 8.8, releve: "2026-12-10" }  # 0 clic ; brief de mise à jour 2026-S50-01 (briefs/a-faire/2026-12-14-follow-ups-titre-en.yaml) : titre et extrait anglais ; page française 39 impressions, position 17
+    demande: { requete: "automated client follow-ups (page anglaise)", impressions: 191, position: 8.8, releve: "2026-12-10" }  # 0 clic ; mise à jour 2026-S50-01 appliquée le 2026-12-15 : titre et extrait anglais réécrits
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: email-automation
