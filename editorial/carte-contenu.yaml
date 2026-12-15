@@ -333,13 +333,13 @@ entries:
     cluster: agents-ia
     pillar: agents
     secondaryKeywords: ["agent ia veille", "veille concurrentielle automatisée", "agent ia veille réglementaire"]
-    fr: { slug: agent-ia-veille-concurrentielle, published: "2026-10-20", updated: null }
-    en: { slug: ai-competitive-monitoring-agent }
+    fr: { slug: agent-ia-veille-concurrentielle, published: "2026-10-20", updated: "2026-12-15" }
+    en: { slug: ai-competitive-monitoring-agent, updated: "2026-12-15" }
     covers: ["comment automatiser une veille concurrentielle", "veille concurrentielle avec ia", "agent ia veille juridique", "agent ia veille technologique"]
     crossSite: "Aucune entrée Kaelia sur la veille (contrôle du 2026-10-18). Se former à la veille avec l'IA relèverait de Kaelia."
     brief: briefs/a-faire/2026-10-18-ai-watch-agent.yaml
     grille: { score: 7, releve: "2026-10-18" }
-    demande: { requete: "ai competitive monitoring agent (page anglaise)", impressions: 106, position: 11.0, releve: "2026-12-10" }  # 1 clic ; brief de mise à jour 2026-S50-02 (briefs/a-faire/2026-12-14-veille-liens-prix-duree.yaml) : deux liens vers les articles prix et durée, jamais indexés
+    demande: { requete: "ai competitive monitoring agent (page anglaise)", impressions: 106, position: 11.0, releve: "2026-12-10" }  # 1 clic ; mise à jour 2026-S50-02 appliquée le 2026-12-15 : deux liens posés vers les articles prix et durée
     gsc: { lastImport: null, position: null, impressions: null }
 
   # ---- Proposé par le stratège le 2026-10-25 ----
