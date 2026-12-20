@@ -1,0 +1,29 @@
+# Brief de mise à jour du 2026-12-20 (stratège), action 2026-S51-02 du rapport SEO.
+# Relecture à 60 jours (règle du 10/11/2026) : une seule suite, le titre.
+id: automation-roi
+type: mise-a-jour
+actionId: 2026-S51-02
+page: https://kaelia-ai.com/blog/calculer-roi-automatisation
+raison: >-
+  Relecture à 60 jours. Article publié le 2026-07-09, jamais retouché. La version française est
+  « Envoyée et indexée » (inputs/gsc/kaelia-ai/couverture.json du 2026-12-19, dernier passage de
+  Google le 2026-12-15) et absente des pages vues sur 28 jours au 2026-12-16
+  (inputs/gsc/kaelia-ai/2026-12-16.json : aucune impression). La version anglaise est au verdict
+  « Google ne reconnaît pas cette URL » (rapport 2026-S51-donnees). Suggestions Google relevées
+  le 2026-12-20 : « roi automatisation » (graine « roi automatisation »), « automation roi
+  formula », « automation roi calculator », « roi automation calculation » (graine « automation
+  roi »). Les titres actuels, « Comment calculer le ROI d'une automatisation » et « How to
+  calculate the ROI of an automation », ne portent ni « formule » ni « formula », que l'article
+  traite dès sa première section (« La formule de base », « The basic formula »). Aucun clic à
+  préserver.
+demande: { suggestion: "automation roi formula", graine: "automation roi", releve: "2026-12-20" }
+changes:
+  - champ: title
+    fr: "ROI d'une automatisation : formule de calcul et exemple"
+    en: "Automation ROI formula: how to calculate it, with an example"
+  - champ: excerpt
+    fr: "ROI d'une automatisation : la formule de calcul, un exemple chiffré complet, les coûts cachés à intégrer et les cas où il vaut mieux ne pas automatiser."
+    en: "The automation ROI formula, a complete worked example, the hidden costs to include and the cases where the right decision is not to automate."
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Titre et extrait seulement, dans les deux fichiers. Rien d'autre : corps, slug, keywords, chiffres et liens intacts. `updated` à la date du jour dans les deux fichiers."

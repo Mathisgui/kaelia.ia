@@ -1,0 +1,28 @@
+# Brief de mise à jour du 2026-12-20 (stratège), action 2026-S51-01 du rapport SEO.
+# Relecture à 60 jours (règle du 10/11/2026) : une seule suite, le titre.
+id: customer-service-automation
+type: mise-a-jour
+actionId: 2026-S51-01
+page: https://kaelia-ai.com/blog/automatiser-service-client-pme
+raison: >-
+  Relecture à 60 jours. Article publié le 2026-08-18, jamais retouché, « Envoyée et indexée »
+  dans les deux langues (inputs/gsc/kaelia-ai/couverture.json du 2026-12-19, dernier passage de
+  Google le 2026-12-15 en français, le 2026-12-11 en anglais), et absent des pages vues sur 28
+  jours au 2026-12-16 dans les deux langues (inputs/gsc/kaelia-ai/2026-12-16.json : aucune
+  impression). Les titres actuels, « Automatiser le service client sans déshumaniser » et
+  « Automating customer service without losing the human touch », annoncent une promesse et ne
+  portent ni « PME », ni « IA », ni « AI », alors que l'adresse des deux pages porte « pme » et
+  « smb ». Suggestions Google relevées le 2026-12-20 (graine « automatiser service client ») :
+  « automatiser service client », « automatisation support client », « automate customer
+  service », « automate customer service with ai ». Aucun clic à préserver.
+demande: { suggestion: "automate customer service with ai", graine: "automatiser service client", releve: "2026-12-20" }
+changes:
+  - champ: title
+    fr: "Automatiser le service client d'une PME : quoi confier à l'IA"
+    en: "Automate customer service with AI: what an SMB can delegate"
+  - champ: excerpt
+    fr: "Automatiser le service client d'une PME : les demandes à confier à l'IA, celles qu'une personne doit valider, comment mesurer le résultat, le coût et la durée."
+    en: "How an SMB can automate customer service with AI: the requests to delegate, the ones a person must validate, how to measure the result, cost and timeline."
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Titre et extrait seulement, dans les deux fichiers. Rien d'autre : corps, slug, keywords, chiffres et liens intacts. `updated` à la date du jour dans les deux fichiers."

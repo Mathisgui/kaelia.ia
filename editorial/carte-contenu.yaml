@@ -27,7 +27,7 @@
 
 version: 1
 site: kaelia-ai.com
-updated: "2026-12-14"
+updated: "2026-12-20"
 
 entries:
   - id: smb-automation-examples
@@ -127,7 +127,7 @@ entries:
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: automation-roi
-    status: publie
+    status: a-mettre-a-jour  # relecture-60j (2026-12-20) : FR indexée sans impression sur 28 jours au 2026-12-16, EN inconnue de Google ; suite retenue : titre et extrait refaits, brief editorial/briefs/a-faire/2026-12-20-roi-titre.yaml (action 2026-S51-02)
     primaryKeyword: "ROI automatisation"
     intent: ""            # a renseigner par le stratege
     cluster: prix-roi
@@ -206,7 +206,7 @@ entries:
     gsc: { lastImport: "2026-11-01", position: null, impressions: null }  # page anglaise : 31 impressions, 0 clic, position 6,9 (rapport 2026-S44-donnees)
 
   - id: customer-service-automation
-    status: publie
+    status: a-mettre-a-jour  # relecture-60j (2026-12-20) : indexée FR et EN, aucune impression sur 28 jours au 2026-12-16 ; suite retenue : titre et extrait refaits, brief editorial/briefs/a-faire/2026-12-20-service-client-titre.yaml (action 2026-S51-01)
     primaryKeyword: "service client IA"
     intent: ""            # a renseigner par le stratege
     cluster: automatisation
@@ -372,11 +372,11 @@ entries:
     en: { slug: null }
     covers: []
     crossSite: "Aucune entrée Kaelia sur la prospection ou la vente (contrôle du 2026-11-10)."
-    demande: { requete: "agent ia commercial", impressions: 35, position: 47.9, releve: "2026-11-05" }  # relevé du 2026-12-13 sur le dernier fichier disponible (28 jours au 2026-12-05) : 2 impressions, position 57,5 ; suggestions Google sans question entière (« agent ia pour commercial », « agent ia prospection commerciale ») : préfiltre non passé, pas de brief, pas de note
+    demande: { requete: "agent ia commercial", impressions: 21, position: 43.8, releve: "2026-12-16" }  # 35 impressions, position 47,9 au 2026-11-05 ; 2 impressions au 2026-12-05 ; préfiltre passé le 2026-12-20 (plus de dix impressions), grille notée ci-dessous : sous six points, pas de brief
     note: >-
       Article, pas une page service : ce qu'un agent IA commercial fait et ne fait pas. Requêtes
       voisines : « agents commerciaux ia » 15 impressions (position 41,3), « agent commercial ia »
       11 (27,5). La page service /agent-ia-commercial fait 77 impressions en position 42 : l'article
       remonte vers elle. À noter sur la grille avant tout brief.
-    grille: { score: null, releve: null }
+    grille: { score: 3, releve: "2026-12-20", lignes: ["Kael'IA a une page qui s'y rattache (/agent-ia-commercial)", "l'intention laisse deviner un budget", "aucune entrée de la carte ne couvre cette intention"] }  # lignes fausses : deux pages d'un grand éditeur de CRM et deux éditeurs de logiciels dans les cinq premiers résultats (relevé du 2026-12-20) ; pages longues et de l'année ; requête à la position 43,8, hors de la fenêtre 8 à 30 ; aucun forum en première page ; aucune question entière dans les suggestions (« agent ia pour commercial », « agent ia prospection commerciale ») ; la requête nomme une catégorie ; aucun cas client validé
     gsc: { lastImport: null, position: null, impressions: null }
