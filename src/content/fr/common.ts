@@ -25,7 +25,7 @@ export const common: CommonContent = {
   langSwitchLabel: "EN",
 
   contact: {
-    email: "m.guillemois@kaelia-formacoach.com",
+    email: "m.guillemois@kaelia-formations.com",
     calendarUrl: CALENDAR_URL,
   },
 

@@ -1,6 +1,7 @@
 import { getDictionary } from "@/content";
 import { buildMetadata } from "@/lib/seo";
-import { faqPageJsonLd, jsonLdScript } from "@/lib/jsonld";
+import { routePath } from "@/lib/routes";
+import { faqPageJsonLd, breadcrumbJsonLd, jsonLdScript } from "@/lib/jsonld";
 import MethodPage from "@/components/templates/MethodPage";
 
 const dict = getDictionary("fr");
@@ -19,6 +20,17 @@ export default function Page() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLdScript(faqPageJsonLd(content.faq)) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLdScript(
+            breadcrumbJsonLd([
+              { name: "Accueil", path: routePath("home", "fr") },
+              { name: "Méthode", path: routePath("method", "fr") },
+            ])
+          ),
+        }}
       />
       <MethodPage content={content} common={dict.common} />
     </>

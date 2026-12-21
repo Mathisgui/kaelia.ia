@@ -1,5 +1,7 @@
 import { getDictionary } from "@/content";
 import { buildMetadata } from "@/lib/seo";
+import { routePath } from "@/lib/routes";
+import { breadcrumbJsonLd, jsonLdScript } from "@/lib/jsonld";
 import CasesPage from "@/components/templates/CasesPage";
 
 const dict = getDictionary("en");
@@ -13,5 +15,20 @@ export const metadata = buildMetadata({
 });
 
 export default function Page() {
-  return <CasesPage content={content} common={dict.common} />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLdScript(
+            breadcrumbJsonLd([
+              { name: "Home", path: routePath("home", "en") },
+              { name: "Case Studies", path: routePath("cases", "en") },
+            ])
+          ),
+        }}
+      />
+      <CasesPage content={content} common={dict.common} />
+    </>
+  );
 }

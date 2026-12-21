@@ -45,7 +45,7 @@ export function buildRssFeed(locale: Locale): string {
         `      <guid isPermaLink="true">${url}</guid>`,
         `      <pubDate>${new Date(post.date).toUTCString()}</pubDate>`,
         `      <description>${escapeXml(post.excerpt)}</description>`,
-        "      <author>m.guillemois@kaelia-formacoach.com (Mathis Guillemois)</author>",
+        "      <author>m.guillemois@kaelia-formations.com (Mathis Guillemois)</author>",
         ...post.keywords.map((kw) => `      <category>${escapeXml(kw)}</category>`),
         "    </item>",
       ].join("\n");

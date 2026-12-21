@@ -67,7 +67,7 @@ export function GET() {
     section("Articles (English)", postLines("en")),
     section("Contact", [
       `- Diagnostic gratuit de 30 minutes : ${SITE_URL}`,
-      "- Email : m.guillemois@kaelia-formacoach.com",
+      "- Email : m.guillemois@kaelia-formations.com",
     ]),
   ].join("\n");
 

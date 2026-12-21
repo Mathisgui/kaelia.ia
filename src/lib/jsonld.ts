@@ -33,7 +33,7 @@ export function professionalServiceJsonLd(locale: Locale) {
     url: SITE_URL,
     logo: `${SITE_URL}/logo-kaelia.png`,
     image: `${SITE_URL}/og-image.png`,
-    email: "m.guillemois@kaelia-formacoach.com",
+    email: "m.guillemois@kaelia-formations.com",
     address: {
       "@type": "PostalAddress",
       streetAddress: "198 Rue des Amis de l'Industrie",
@@ -67,7 +67,7 @@ export function organizationJsonLd() {
     name: SITE_NAME,
     url: SITE_URL,
     logo: `${SITE_URL}/logo-kaelia.png`,
-    email: "m.guillemois@kaelia-formacoach.com",
+    email: "m.guillemois@kaelia-formations.com",
   };
 }
 
