@@ -127,16 +127,17 @@ entries:
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: automation-roi
-    status: a-mettre-a-jour  # relecture-60j (2026-12-20) : FR indexée sans impression sur 28 jours au 2026-12-16, EN inconnue de Google ; suite retenue : titre et extrait refaits, brief editorial/briefs/a-faire/2026-12-20-roi-titre.yaml (action 2026-S51-02)
+    status: publie  # relecture-60j (2026-12-20) : action 2026-S51-02 appliquée le 2026-12-22 ; titre et extrait refaits
     primaryKeyword: "ROI automatisation"
     intent: ""            # a renseigner par le stratege
     cluster: prix-roi
     pillar: automations
     secondaryKeywords: ["rentabilité automatisation", "coût automatisation", "calcul ROI", "automatisation PME"]
-    fr: { slug: calculer-roi-automatisation, published: "2026-07-09", updated: null }
-    en: { slug: calculate-automation-roi }
+    fr: { slug: calculer-roi-automatisation, published: "2026-07-09", updated: "2026-12-22" }
+    en: { slug: calculate-automation-roi, updated: "2026-12-22" }
     covers: []
     crossSite: null
+    demande: { suggestion: "automation roi formula", graine: "automation roi", releve: "2026-12-20" }
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: automation-pricing
