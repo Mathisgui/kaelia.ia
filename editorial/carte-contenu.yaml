@@ -27,7 +27,7 @@
 
 version: 1
 site: kaelia-ai.com
-updated: "2026-12-20"
+updated: "2026-12-27"
 
 entries:
   - id: smb-automation-examples
@@ -244,6 +244,7 @@ entries:
     en: { slug: accounting-firm-automation }
     covers: []
     crossSite: null
+    demande: { requete: "automatisation cabinet comptable", impressions: 93, position: 45.0, releve: "2026-12-23" }  # 163 impressions sur la page, position 38,3 ; partage « automatisation comptabilité » avec invoice-automation ; brief de liens croisés 2026-S52-02 (briefs/a-faire/2026-12-27-factures-cabinet-comptable-liens.yaml), aucun titre touché
     gsc: { lastImport: null, position: null, impressions: null }
 
   - id: training-provider-tools
@@ -283,6 +284,7 @@ entries:
     en: { slug: automate-quote-creation }
     covers: []
     crossSite: null
+    demande: { requete: "quote automation", impressions: 62, position: 19.8, releve: "2026-12-23" }  # page anglaise : 253 impressions, 0 clic, position 23,7 ; brief de titre et d'extrait anglais 2026-S52-01 (briefs/a-faire/2026-12-27-devis-titre-en.yaml) ; pas de nouveau titre anglais avant 60 jours après l'application
     gsc: { lastImport: null, position: null, impressions: null }
 
   # ---- Sujets validés par Mathis le 2026-09-22, en attente de rédaction ----

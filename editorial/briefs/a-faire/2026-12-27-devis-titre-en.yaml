@@ -1,0 +1,28 @@
+# Brief de mise à jour du 2026-12-27 (stratège), action 2026-S52-01 du rapport SEO.
+id: quote-automation
+type: mise-a-jour
+actionId: 2026-S52-01
+page: https://kaelia-ai.com/en/blog/automate-quote-creation
+raison: >-
+  Requête nouvelle à portée (rapport 2026-S52-donnees, 28 jours au 2026-12-23) : « quote
+  automation » 62 impressions, 0 clic, position 19,8 ; « automate quotes » 18 impressions,
+  position 19,3 ; « automate quotations with ai » 37 impressions, position 35,7. La page reçoit
+  253 impressions, 0 clic, position 23,7 (inputs/gsc/kaelia-ai/2026-12-23.json). Son titre
+  anglais, « Automating the creation of your quotes », n'a jamais été retouché et ne porte ni
+  « quote automation » ni « automate quotes », alors que le mot-clé « quote automation » figure
+  déjà dans ses keywords. Aucune requête n'apporte de clic : le nouveau titre n'a rien à
+  préserver. Dernière modification du fichier anglais : 2026-11-18 (un lien, lors d'une
+  fusion), hors de la fenêtre de 14 jours. Version française intacte : 85 impressions,
+  position 32, et « devis automatisé » passe de la position 76,8 à 41,5 (31 impressions) sans
+  qu'on y touche. L'anglais se pilote (ligne éditoriale du 10/11).
+demande: { requete: "quote automation", impressions: 62, position: 19.8, releve: "2026-12-23" }
+changes:
+  - champ: title
+    fr: null  # titre français intact
+    en: "Quote automation: how to automate quotes with AI"
+  - champ: excerpt
+    fr: null
+    en: "Quote automation for SMBs: how to automate quotes from the client request to a document ready to send, with catalog pricing, human validation and no re-typing."
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Titre et extrait anglais seulement (automate-quote-creation.mdx). Rien d'autre : corps, slug, keywords, titre et extrait français, chiffres et liens intacts. `updated` à la date du jour dans les deux fichiers."

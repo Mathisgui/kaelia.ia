@@ -1,0 +1,37 @@
+# Brief de mise à jour du 2026-12-27 (stratège), action 2026-S52-02 du rapport SEO.
+id: accounting-firm-automation
+type: mise-a-jour
+actionId: 2026-S52-02
+page: https://kaelia-ai.com/blog/automatisation-cabinet-comptable
+raison: >-
+  Deux pages du même site sur les mêmes requêtes, sans aucun lien entre elles (rapport
+  2026-S52-donnees, « Plusieurs pages sur la même requête ») : « automatisation comptabilité »,
+  /blog/automatisation-cabinet-comptable (22 impressions, position 27,7) et
+  /blog/automatiser-traitement-factures (9 impressions, position 10) ; « comment automatiser les
+  tâches à faible valeur ajoutée dans un cabinet d'expertise comptable ? », 10 impressions en
+  position 5,7 pour la première, 8 en position 9,3 pour la seconde. L'article cabinet comptable
+  reçoit 163 impressions, 0 clic, position 38,3 ; sa requête principale, « automatisation
+  cabinet comptable », 93 impressions en position 45 (inputs/gsc/kaelia-ai/2026-12-23.json) :
+  trop loin pour qu'un titre change quelque chose. L'article factures est la première page du
+  site (734 impressions, position 15,9) et ne pointe pas vers lui ; l'article cabinet comptable
+  ne pointe pas vers l'article factures (relevé du 2026-12-27 dans src/content/blog). Le
+  playbook demande de différencier deux pages qui se partagent une requête : chacune renvoie à
+  l'autre avec une ancre qui dit son angle (le cabinet dans son ensemble, le traitement des
+  factures). Dernière modification de l'article factures : 2026-11-24, sa mesure à 28 jours est
+  close ; l'article cabinet comptable n'a jamais été retouché. Aucun titre ne change (titre
+  français de l'article factures protégé jusqu'au 2027-01-23).
+demande: { requete: "automatisation cabinet comptable", impressions: 93, position: 45.0, releve: "2026-12-23" }
+changes:
+  - champ: lien
+    from: "/blog/automatiser-traitement-factures, section « Les cas particuliers à prévoir », à la fin du dernier paragraphe (celui qui commence par « C'est précisément le rôle de la phase pilote ») ; en anglais, /en/blog/automate-invoice-processing, section « The edge cases to plan for », à la fin du dernier paragraphe"
+    to: "/blog/automatisation-cabinet-comptable (FR) et /en/blog/accounting-firm-automation (EN)"
+    anchor: "l'automatisation d'un cabinet comptable"
+    note: "une phrase ajoutée, sans chiffre : « Pour un cabinet qui traite les factures de ses clients dossier par dossier, voir [l'automatisation d'un cabinet comptable](/blog/automatisation-cabinet-comptable). » En anglais : « For a firm that handles its clients' invoices file by file, see [automation for accounting firms](/en/blog/accounting-firm-automation). »"
+  - champ: lien
+    from: "/blog/automatisation-cabinet-comptable, section « La saisie des pièces comptables », à la fin du premier paragraphe (après « … ou les montants inhabituels. ») ; en anglais, /en/blog/accounting-firm-automation, section « Entering accounting source documents », à la fin du premier paragraphe"
+    to: "/blog/automatiser-traitement-factures (FR) et /en/blog/automate-invoice-processing (EN)"
+    anchor: "l'automatisation du traitement des factures"
+    note: "une phrase ajoutée, sans chiffre : « Le détail, de la lecture de la pièce à l'écriture, est dans notre article sur [l'automatisation du traitement des factures](/blog/automatiser-traitement-factures). » En anglais : « The step-by-step, from reading the document to posting the entry, is in our article on [invoice processing automation](/en/blog/automate-invoice-processing). »"
+sources: []  # aucune donnée chiffrée nouvelle
+terrainCaseId: null
+constraints: "Deux phrases de lien ajoutées (une par article, FR et EN), rien d'autre : titres, extraits, slug, keywords, chiffres et liens existants intacts. Aucun chiffre nouveau. `updated` à la date du jour dans les quatre fichiers. Les quatre pages existent dans src/content/blog (vérifié le 2026-12-27)."
