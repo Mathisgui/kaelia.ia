@@ -281,7 +281,7 @@ entries:
     pillar: agentSales
     secondaryKeywords: ["génération devis", "devis automatique", "création devis PME"]
     fr: { slug: automatiser-creation-devis, published: "2026-09-22", updated: null }
-    en: { slug: automate-quote-creation }
+    en: { slug: automate-quote-creation, updated: "2026-12-29" }
     covers: []
     crossSite: null
     demande: { requete: "quote automation", impressions: 62, position: 19.8, releve: "2026-12-23" }  # page anglaise : 253 impressions, 0 clic, position 23,7 ; brief de titre et d'extrait anglais 2026-S52-01 (briefs/a-faire/2026-12-27-devis-titre-en.yaml) ; pas de nouveau titre anglais avant 60 jours après l'application
