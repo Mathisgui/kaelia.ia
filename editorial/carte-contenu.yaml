@@ -77,8 +77,8 @@ entries:
     cluster: automatisation
     pillar: agentDocs
     secondaryKeywords: ["OCR facture", "saisie comptable automatique", "extraction données facture", "traitement factures PME"]
-    fr: { slug: automatiser-traitement-factures, published: "2026-06-11", updated: "2026-11-24" }
-    en: { slug: automate-invoice-processing, updated: "2026-11-24" }
+    fr: { slug: automatiser-traitement-factures, published: "2026-06-11", updated: "2026-12-29" }
+    en: { slug: automate-invoice-processing, updated: "2026-12-29" }
     covers: ["automatisation du traitement des factures", "automatisation facture"]
     crossSite: null
     demande: { requete: "automatisation du traitement des factures", impressions: 15, position: 13.5, releve: "2026-11-19" }  # mise à jour 2026-S47-02 appliquée le 2026-11-24 ; titre français changé, pas de nouveau titre avant le 2027-01-23
@@ -240,8 +240,8 @@ entries:
     cluster: metiers
     pillar: automations
     secondaryKeywords: ["expert-comptable IA", "saisie comptable automatique", "automatisation collaborateur comptable"]
-    fr: { slug: automatisation-cabinet-comptable, published: "2026-09-01", updated: null }
-    en: { slug: accounting-firm-automation }
+    fr: { slug: automatisation-cabinet-comptable, published: "2026-09-01", updated: "2026-12-29" }
+    en: { slug: accounting-firm-automation, updated: "2026-12-29" }
     covers: []
     crossSite: null
     demande: { requete: "automatisation cabinet comptable", impressions: 93, position: 45.0, releve: "2026-12-23" }  # 163 impressions sur la page, position 38,3 ; partage « automatisation comptabilité » avec invoice-automation ; brief de liens croisés 2026-S52-02 (briefs/a-faire/2026-12-27-factures-cabinet-comptable-liens.yaml), aucun titre touché
